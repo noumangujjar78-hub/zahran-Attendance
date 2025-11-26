@@ -1,0 +1,7 @@
+{
+  "name": "Zahran Attendance",
+  "description": "Dual-language staff attendance system with GPS verification, Admin Dashboard, and AI Insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
